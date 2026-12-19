@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-19T16:55:53+00:00",
+  "n_documents": 24,
+  "n_questions": 50,
+  "methods": {
+    "tfidf": {
+      "overall": {
+        "recall@1": 0.79,
+        "recall@3": 0.89,
+        "recall@5": 0.92,
+        "mrr": 0.8557874800637958
+      },
+      "lexical": {
+        "recall@1": 0.96,
+        "recall@3": 0.98,
+        "recall@5": 1.0,
+        "mrr": 0.98
+      },
+      "paraphrase": {
+        "recall@1": 0.62,
+        "recall@3": 0.8,
+        "recall@5": 0.84,
+        "mrr": 0.7315749601275917
+      },
+      "mean_latency_ms": 0.4987278580001657
+    },
+    "lsa": {
+      "overall": {
+        "recall@1": 0.76,
+        "recall@3": 0.84,
+        "recall@5": 0.92,
+        "mrr": 0.8257874800637959
+      },
+      "lexical": {
+        "recall@1": 0.96,
+        "recall@3": 0.98,
+        "recall@5": 1.0,
+        "mrr": 0.98
+      },
+      "paraphrase": {
+        "recall@1": 0.56,
+        "recall@3": 0.7,
+        "recall@5": 0.84,
+        "mrr": 0.6715749601275917
+      },
+      "mean_latency_ms": 0.747424404999947
+    },
+    "hashing": {
+      "overall": {
+        "recall@1": 0.73,
+        "recall@3": 0.88,
+        "recall@5": 0.89,
+        "mrr": 0.8186359649122806
+      },
+      "lexical": {
+        "recall@1": 0.96,
+        "recall@3": 0.96,
+        "recall@5": 0.98,
+        "mrr": 0.97
+      },
+      "paraphrase": {
+        "recall@1": 0.5,
+        "recall@3": 0.8,
+        "recall@5": 0.8,
+        "mrr": 0.6672719298245614
+      },
+      "mean_latency_ms": 0.5226459870009421
+    },
+    "bm25": {
+      "overall": {
+        "recall@1": 0.79,
+        "recall@3": 0.87,
+        "recall@5": 0.9,
+        "mrr": 0.8507815693078851
+      },
+      "lexical": {
+        "recall@1": 0.96,
+        "recall@3": 0.98,
+        "recall@5": 1.0,
+        "mrr": 0.9733333333333333
+      },
+      "paraphrase": {
+        "recall@1": 0.62,
+        "recall@3": 0.76,
+        "recall@5": 0.8,
+        "mrr": 0.7282298052824369
+      },
+      "mean_latency_ms": 0.05376663499691858
+    },
+    "hybrid": {
+      "overall": {
+        "recall@1": 0.79,
+        "recall@3": 0.89,
+        "recall@5": 0.92,
+        "mrr": 0.8545910931174089
+      },
+      "lexical": {
+        "recall@1": 0.96,
+        "recall@3": 0.98,
+        "recall@5": 1.0,
+        "mrr": 0.9733333333333333
+      },
+      "paraphrase": {
+        "recall@1": 0.62,
+        "recall@3": 0.8,
+        "recall@5": 0.84,
+        "mrr": 0.7358488529014845
+      },
+      "mean_latency_ms": 0.5768761489998724
+    }
+  }
+}

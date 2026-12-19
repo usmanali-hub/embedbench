@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "embedbench"
+version = "0.1.0"
+description = "Real embeddings vs baselines, same test set: an honest retrieval benchmark"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.26",
+    "scikit-learn>=1.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+embedbench = "embedbench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
